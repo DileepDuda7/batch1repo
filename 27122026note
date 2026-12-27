@@ -67,7 +67,12 @@ CLI(command line interfaace)CLI(command line interfaace)
 
 * if you face any issue do CNTRL + C This means cancel current execuetion.
 
-` 
+q -> quit
+
+git pull --rebase  -> retreiving latest code pulling into our local repo
+
+git branch <branch name>
+
  
  
 
