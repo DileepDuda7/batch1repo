@@ -1,0 +1,81 @@
+=====================  Git and GitHub  =====================
+
+-> before Git commands need to know baase linux commands.
+
+*** Linux Basic Commands ***
+
+CLI(command line interfaace)CLI(command line interfaace)
+
+ -> To know your current directory : pwd(present working directory)
+	
+ -> To switch/change path : cd(change directory)
+ 
+ -> to back one step back path : cd ..(CD SPACE ..)
+ 
+ -> to clear entered commands in Screen -> clear or ctrl + L
+
+ -> create file :- touch filename
+ -> create Multiple  files :- touch filename1 filename2 filename3 etc...
+ 
+ -> create directory/folder : mkdir(make directory) directoryname
+ -> create multiple directories :- mkdir directory1 directory2 directory3 etc...
+ 
+ -> Remove File/Directory -> rm -rf <filename/directoryname>
+ 
+ -> to view the file extensions -> ll(long list)
+ 
+ -> List of files -> ls(list)
+ 
+ -> list of files with hidden files -> ls -la
+ 
+ -> list of file with ascending order -> ls -lrth
+ 
+ -> to know the history : history
+ 
+ -> to view file content -> cat <filename>
+ 
+ -> To Edit the file -> vi/nano 
+ 
+ 
+ ============================== GIT Concept =========================
+ 
+ git init  -> it creates hidden empty git repository example : .git
+ 
+ git config --global user.name "DileepD"
+ 
+ git config --global user.email "dileep.dmv@gmail.com"
+ 
+ git add <filename>
+
+ git commit -m "committing changes" <filename> 
+ 
+ git status -> it will show if it is untracked or unstaged
+ 
+ Note : 1. git add <filename> => Unstacked
+        2. git commit -m "committing changes" <filename>  => Tracked
+		
+ git log -> it will show who is author and time of creation and what files are commited.
+
+ git show <commitId>  -> it will shows that file content information based on commitId
+
+ git --help -> it shows all the related commands with description
+ 
+ git add . -> if we need to move multiple files at aa time from workspace to stagging then we can use this command(No need
+              mention all the file names)
+			  
+ git clone <URL> -> it will clone remote repo copy and paste into our local machine.
+
+* if you face any issue do CNTRL + C This means cancel current execuetion.
+
+` 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
